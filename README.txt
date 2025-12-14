@@ -19,6 +19,6 @@ Using python, 3 additional CSV files were also generated:
 - Ranked list of predicted customer spending (Regression model)
 
 
-The files were imported to PowerBI, where data was further cleaned, fomats changed etc. Interactive graphs were created. 
+The files were imported to PowerBI, where data was further cleaned, formats changed etc. Interactive graphs were created. 
 Background was created in Powerpoint and then imported to PowerBi.
 
