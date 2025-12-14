@@ -1,0 +1,2 @@
+Link to Kaggle where dataset as found:
+https://www.kaggle.com/code/fabiendaniel/customer-segmentation/input
